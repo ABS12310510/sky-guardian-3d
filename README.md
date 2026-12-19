@@ -22,6 +22,13 @@ GitHub Pages 首次部署完成后，可从仓库的 **Settings → Pages** 查�
 - 拾取绿色补给可恢复生命，特殊补给可清除屏幕敌机
 - P：暂停
 
+## 敌机与首领
+
+- 截击侦察机高速穿插，追猎者会跟随玩家横移。
+- 双联炮突击机从左右炮口同时发射两枚追踪弹；重装轰炸机发射三路弹幕。
+- 每两个扇区出现一名首领，依次轮换虚空收割者、帝国无畏舰和天顶级母舰。首领拥有独立生命条与扇形、多炮口或宽幅弹幕。
+- 击败首领会掉落武器升级包和治疗包；拾取清屏包可消灭当前画面内的敌机。
+
 ## 素材与许可
 
 assets/ 中的三个 GLB 模型来自 [Touhid-HZ/shooter-asset-library](https://github.com/Touhid-HZ/shooter-asset-library) 所收录的 Kenney 与 Quaternius CC0 模型：
@@ -32,8 +39,12 @@ assets/ 中的三个 GLB 模型来自 [Touhid-HZ/shooter-asset-library](https://
 
 来源项目的完整授权说明见 [ATTRIBUTION.md](https://github.com/Touhid-HZ/shooter-asset-library/blob/main/ATTRIBUTION.md)。
 
+新增敌机与首领的 OBJ 模型来自 GitHub 上的 [Quaternius Ultimate Spaceships](https://github.com/yolanother/QuaterniusUltimateSpaceships) 素材仓库，原作者页面将此素材包标记为 [CC0](https://quaternius.com/packs/ultimatespaceships.html)。模型在游戏中直接着色使用；项目不包含单独的贴图文件。
+
 ## 文件
 
 - index.html：完整的网页游戏
 - assets/：游戏所需 3D 模型
+- assets/ships/：新增敌机和首领的 Quaternius 飞船模型（OBJ/MTL）
 - .github/workflows/pages.yml：推送到 main 后自动部署到 GitHub Pages
+
