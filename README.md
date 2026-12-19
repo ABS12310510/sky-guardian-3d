@@ -1,2 +1,39 @@
-# sky-guardian-3d
-Browser-based 3D plane shooter with CC0 models and GitHub Pages deployment.
+# 星空守卫 · Sky Guardian 3D
+
+一个无需安装的浏览器 3D 飞机大战。打开在线页面即可游玩；本仓库同时保留网页源码和所需的 3D 模型资源。
+
+## 在线游玩
+
+GitHub Pages 首次部署完成后，可从仓库的 **Settings → Pages** 查看游戏网址。以后推送到 main 分支时会自动更新网页。
+
+## 本地运行
+
+可直接打开 index.html，或在项目目录运行：
+
+    python -m http.server 8000
+
+再访问 http://localhost:8000。游戏加载 Three.js 时需要联网；assets/ 中的飞机与陨石模型随项目提供。
+
+## 操作
+
+- A / D 或 ← / →：左右移动
+- W / S 或 ↑ / ↓：前后移动
+- 空格：单发射击；拾取金色武器补给可增加弹幕数量
+- 拾取绿色补给可恢复生命，特殊补给可清除屏幕敌机
+- P：暂停
+
+## 素材与许可
+
+assets/ 中的三个 GLB 模型来自 [Touhid-HZ/shooter-asset-library](https://github.com/Touhid-HZ/shooter-asset-library) 所收录的 Kenney 与 Quaternius CC0 模型：
+
+- hero.glb：Quaternius q-ships-spaceship.glb
+- enemy.glb：Quaternius q-ships-spaceship2.glb
+- meteor.glb：Kenney Space k-space-meteor.glb
+
+来源项目的完整授权说明见 [ATTRIBUTION.md](https://github.com/Touhid-HZ/shooter-asset-library/blob/main/ATTRIBUTION.md)。
+
+## 文件
+
+- index.html：完整的网页游戏
+- assets/：游戏所需 3D 模型
+- .github/workflows/pages.yml：推送到 main 后自动部署到 GitHub Pages
